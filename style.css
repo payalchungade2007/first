@@ -1,0 +1,25 @@
+body {
+    background-color: #f4f4f4;
+    text-align: center;
+    margin-top: 200px;
+    font-family: Arial, sans-serif;
+}
+
+h1 {
+    color: #53d11d; /* Purple text */
+    font-size: 50px;
+}
+
+button {
+    background-color: #22e349;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    font-size: 18px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #aa497d;
+}
